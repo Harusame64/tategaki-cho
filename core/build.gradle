@@ -13,11 +13,11 @@ tasks.withType(JavaCompile).configureEach {
 }
 
 dependencies {
-    implementation "org.jsoup:jsoup:1.23.2"
+    implementation "org.jsoup:jsoup:1.24.1"
     // Android has org.json in the platform; core compiles and tests against the same API.
     compileOnly "org.json:json:20260814"
     testImplementation "org.json:json:20260814"
-    implementation "org.apache.commons:commons-lang3:3.21.0"
+    implementation "org.apache.commons:commons-lang3:3.22.0"
     implementation "org.apache.commons:commons-compress:1.28.0"
     implementation "org.apache.commons:commons-collections4:4.6.0"
     implementation "commons-io:commons-io:2.22.0"
