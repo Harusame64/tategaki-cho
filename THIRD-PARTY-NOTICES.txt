@@ -8,7 +8,7 @@ beside the component where noted.
 
 The libraries are the app's runtime dependencies (both builds, public and
 personal), as resolved by Gradle for the release runtime classpath on
-2026-10-26. Test-only dependencies are not shipped and are not listed.
+2026-12-02. Test-only dependencies are not shipped and are not listed.
 
 Licence texts:
   Apache License 2.0 ........ licenses/Apache-2.0.txt
@@ -19,7 +19,7 @@ Licence texts:
 ================================================================================
 
 1. Apache Commons
-   - commons-lang3 3.21.0         Copyright 2001-2026 The Apache Software Foundation
+   - commons-lang3 3.22.0         Copyright 2001-2026 The Apache Software Foundation
    - commons-compress 1.28.0      Copyright 2002-2025 The Apache Software Foundation
    - commons-collections4 4.6.0   Copyright 2001-2026 The Apache Software Foundation
    - commons-io 2.22.0            Copyright 2002-2026 The Apache Software Foundation
@@ -46,7 +46,7 @@ Licence texts:
 --------------------------------------------------------------------------------
 
 3. jsoup
-   - jsoup 1.23.2
+   - jsoup 1.24.1
 
    Copyright (c) 2009-2026 Jonathan Hedley <https://jsoup.org/>
    License: MIT License (licenses/MIT-jsoup.txt)
