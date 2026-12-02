@@ -1,0 +1,1 @@
+Updated the libraries the app is built with, including jsoup, which reads the web pages. How the app looks and works is unchanged.
